@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Nav } from "@/components/nav";
 import { Footer } from "@/components/footer";
@@ -15,17 +15,18 @@ import {
   OG_IMAGE,
 } from "@/lib/seo";
 
-const inter = Inter({
+const inter = localFont({
+  src: "./fonts/InterVariable.woff2",
+  weight: "100 900",
   variable: "--font-inter",
-  subsets: ["latin"],
   display: "swap",
 });
 
-const sourceSerif = Source_Serif_4({
+const sourceSerif = localFont({
+  src: "./fonts/SourceSerif4Variable-Roman.woff2",
+  weight: "200 900",
   variable: "--font-source-serif",
-  subsets: ["latin"],
   display: "swap",
-  weight: ["400", "600", "700"],
 });
 
 export const metadata: Metadata = {
